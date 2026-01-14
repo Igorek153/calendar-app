@@ -296,6 +296,9 @@ button:disabled {
     .lesson-form {
         flex: none;
         width: 100%;
+        display: flex;
+        flex-direction: column;
+        row-gap: 12px;
     }
 
     .finance-block {
@@ -350,6 +353,17 @@ button:disabled {
 }
 
 @media (max-width: 480px) {
+    .student-form{
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+    .student-item{
+        width: 100%;
+    }
+    #studentColor{
+        width: 100%;
+    }
     #calendar {
         grid-template-columns: 50px repeat(var(--days-in-month), 100px);
         min-width: calc(50px + 100px * var(--days-in-month));
