@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Текущая неделя - Календарь</title>
+    <link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+
+<!-- Ссылка на страницу учеников -->
+<div style="margin-bottom: 20px;">
+    <a href="students.html" style="text-decoration: none; color: #2563eb; font-weight: 600;">
+        Перейти к ученикам
+    </a>
+</div>
+
+<!-- Добавить урок + финансы -->
+<div class="controls lesson-controls">
+    <div class="lesson-form">
+        <h2>Добавить урок</h2>
+        <select id="studentSelect"></select>
+        <input type="date" id="lessonDate">
+        <input type="time" id="lessonStart">
+        <input type="time" id="lessonEnd">
+        <label>
+            <input type="checkbox" id="regularLesson">
+            Регулярный (еженедельно)
+        </label>
+        <button id="addLessonBtn" onclick="addLesson()">Добавить урок</button>
+    </div>
+
+    <div class="finance-block">
+        <p>💰 План: <b id="plannedIncome">0</b></p>
+        <p>✅ Факт: <b id="actualIncome">0</b></p>
+    </div>
+</div>
+
+<!-- Навигация недели -->
+<div style="margin: 16px 0; display: flex; justify-content: space-between; align-items: center;">
+    <button class="navigation" id="prevWeek">← <span>Прошлая неделя</span></button>
+    <div id="monthLabel"></div>
+    <button class="navigation" id="nextWeek"><span>Следующая неделя</span> →</button>
+</div>
+
+<!-- Календарь -->
+<div class="calendar-wrapper">
+    <div id="calendar"></div>
+</div>
+<script src="script.js" defer></script>
+</body>
+</html>
